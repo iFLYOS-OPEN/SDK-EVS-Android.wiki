@@ -1,5 +1,3 @@
-# 将 Demo 兼容到 Android 4.4
-
 # 为什么
 
 由于 Demo 中加入了可使用扫码直接替换 client id 的功能，并且使用了 cameraX 来实现，导致了无法将 demo 运行到 Android 4.4 上。本文介绍如何去掉 cameraX 相关内容以达到在 Android 4.4 上运行的目的。
