@@ -1,4 +1,4 @@
-Welcome to the SDK-EVS-Android wiki!
+
 
 ## 更新历史
 
